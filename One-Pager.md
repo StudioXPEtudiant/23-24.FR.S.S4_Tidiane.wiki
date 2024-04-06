@@ -1,9 +1,13 @@
-### NOM DU JEU
+# NOM DU JEU
 type: jeu de cartes
 
 ## 3C
-Character:
 
+### Camera:
+
+Première personne vue de dessus, pas contrôlable
+
+### Character:
 
 en combat:
 -poser une carte
