@@ -9,7 +9,7 @@ Première personne vue de dessus, pas contrôlable
 
 ### Character
 
-   en combat:
+> en combat:
 
 -poser une carte
 
@@ -19,16 +19,34 @@ Première personne vue de dessus, pas contrôlable
 
 -tisser des liens d'affinité(pas automatique, comme les cartes attaquent en faces d'elles)
 
--compétences?
+_-compétences?_
 
 -lancer la phase de combat
 
-   Hors combat:
+   > Hors combat:
 
 -choisir les modes de jeu(campagne, multi local, multi mondial)
+
+-paramètres(son, résolution, contrôles)
 
 -ajouter des amis(pour le multi local)
 
 -regarder sa collection de cartes
 
+_-augmenter le niveau des cartes? pouvoir spécial?_
 
+_-amélioration du player?_
+
+### Controller
+
+>Clavier
+
+click gauche + bouger la souris
+
+ou
+
+Espace + flèches directionelles( ou ZQSD)
+
+> Manette
+
+Joystick + un bouton de la manette
