@@ -3,15 +3,15 @@ type: jeu de cartes
 
 ## 3C
 
-### Camera:
+### Camera
 
 Première personne vue de dessus, pas contrôlable
 
-### Character:
+### Character
 
-en combat:
+   en combat:
+
 -poser une carte
-
 
 -choisir les 2 cartes qui vont attaquer (une carte attaquera celle en face d'elle, si il n'y a pas de carte en face elle attaquera celle la plus au centre, sinon elle attaque les PV du joueur adverses)
 
@@ -22,3 +22,13 @@ en combat:
 -compétences?
 
 -lancer la phase de combat
+
+   Hors combat:
+
+-choisir les modes de jeu(campagne, multi local, multi mondial)
+
+-ajouter des amis(pour le multi local)
+
+-regarder sa collection de cartes
+
+
