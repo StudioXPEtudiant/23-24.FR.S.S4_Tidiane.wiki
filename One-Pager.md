@@ -1,0 +1,20 @@
+### NOM DU JEU
+type: jeu de cartes
+
+## 3C
+Character:
+
+
+en combat:
+-poser une carte
+
+
+-choisir les 2 cartes qui vont attaquer (une carte attaquera celle en face d'elle, si il n'y a pas de carte en face elle attaquera celle la plus au centre, sinon elle attaque les PV du joueur adverses)
+
+-rappel des affinités
+
+-tisser des liens d'affinité(pas automatique, comme les cartes attaquent en faces d'elles)
+
+-compétences?
+
+-lancer la phase de combat
