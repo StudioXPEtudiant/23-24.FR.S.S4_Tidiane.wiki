@@ -21,9 +21,8 @@ Première personne vue de dessus, pas contrôlable
 
 _-compétences?_
 
--lancer la phase de combat
-
    > Hors combat:
+-lancer la phase de combat
 
 -choisir les modes de jeu(campagne, multi local, multi mondial)
 
