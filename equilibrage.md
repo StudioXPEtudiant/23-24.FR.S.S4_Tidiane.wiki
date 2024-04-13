@@ -1,8 +1,11 @@
  > élément :
 
 -feu :
+
 -plante :
+
 -eau :
+
 -foudre :
 
  > mage :
