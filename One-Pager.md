@@ -25,7 +25,7 @@ _-compétences?_
 
 -lancer la phase de combat
 
--choisir les modes de jeu(campagne, multi local, multi mondial)
+-choisir les modes de jeu(campagne, tour, multi local) (peut etre mondial)
 
 -paramètres(son, résolution, contrôles)
 
@@ -33,9 +33,9 @@ _-compétences?_
 
 -regarder sa collection de cartes
 
-_-augmenter le niveau des cartes? pouvoir spécial?_
+-augmenter le niveau des cartes (via campagne)
 
-_-amélioration du player?_
+_-pouvoir spécial?_
 
 ### Controller
 
