@@ -36,6 +36,7 @@ _-compétences?_
 -augmenter le niveau des cartes (via campagne)
 
 _-pouvoir spécial?_
+-Modifier son deck
 
 ### Controller
 
