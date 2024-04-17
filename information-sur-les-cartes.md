@@ -19,41 +19,103 @@ Les synergies élémentaires ne sont pas égale il y a FEU/eau --> PLANTE/foudre
 ### solo
 
 -feu :
+
 N1
+
 N2
+
 N3
+
 N4
+
 -plante :
+
 N1
+
 N2
+
 N3
+
 N4
+
 -eau :
+
 N1
+
 N2
+
 N3
+
 N4
+
 -foudre :
+
 N1
+
 N2
+
 N3
+
 N4
+
 -blanc :
+
 N1
+
 N2
+
 N3
+
 N4
+
 -violet :
+
 N1
+
 N2
+
 N3
+
 N4
+
 ### synergies :
 
 -feu/eau :
 
+N1
+
+N2
+
+N3
+
+N4
+
 -plante/foudre :
+
+N1
+
+N2
+
+N3
+
+N4
 
 -blanc :
 
+N1
+
+N2
+
+N3
+
+N4
+
 -violet :
+
+N1
+
+N2
+
+N3
+
+N4
