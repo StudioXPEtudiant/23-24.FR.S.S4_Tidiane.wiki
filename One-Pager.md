@@ -18,6 +18,7 @@ Première personne vue de dessus, pas contrôlable
 -rappel des affinités
 
 -tisser des liens d'affinité(pas automatique, comme les cartes attaquent en faces d'elles)
+- fin du tour on peut 2changé nos carte de place pour brouiller notre adversaire
 
 _-compétences?_
 
