@@ -1,6 +1,12 @@
- ### solo
+## force/faiblesse
 
-> élément :
+feu --> plante --> eau --> foudre --> feu.......
+
+violet --> élément --> blanc --> violet......
+
+## pv/attaque 
+
+### solo
 
 -feu :
 
