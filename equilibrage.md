@@ -1,4 +1,6 @@
- > élément :
+ ### solo
+
+> élément :
 
 -feu :
 
@@ -8,10 +10,16 @@
 
 -foudre :
 
- > mage :
-
 -blanc :
 
- > démon :
+-violet :
+
+### synergies :
+
+-feu/eau :
+
+-plante/foudre :
+
+-blanc :
 
 -violet :
