@@ -10,6 +10,14 @@ feu --> plante --> eau --> foudre --> feu …
 
 violet --> élément --> blanc --> violet …
 
+fort = +1
+
+faible = -1
+
+Exemple : plante 9/7 vs eau 9/7
+
+plante fera 10 de dégâts et eau en fera 8
+
 Les synergies élémentaires ne sont pas égale il y a FEU/eau --> PLANTE/foudre --> EAU/feu --> FOUDRE/plante …
 
 (il y a un chef dans la synergie mais il n'a pas de bonus)
@@ -82,40 +90,42 @@ N4 15/7 7/15
 
 -feu/eau :
 
-N1
+N1 +3
 
-N2
+N2 +3
 
-N3
+N3 +3
 
-N4
+N4 +3
 
 -plante/foudre :
 
-N1
+N1 +3
 
-N2
+N2 +3
 
-N3
+N3 +3
 
-N4
+N4 +3
 
 -blanc :
 
-N1
+N1 +3
 
-N2
+N2 +3
 
-N3
+N3 +3
 
-N4
+N4 +3
+
 
 -violet :
 
-N1
+N1 +3
 
-N2
+N2 +3
 
-N3
+N3 +3
 
-N4
+N4 +3
+
