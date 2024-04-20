@@ -1,1 +1,3 @@
-Welcome to the 23-24.FR.S.S4_Tidiane wiki!
+Bienvenue sur le Wiki de La Synergie Des Esprits
+
+[One pager](One pager)
