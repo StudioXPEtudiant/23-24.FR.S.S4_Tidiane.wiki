@@ -1,4 +1,4 @@
-# NOM DU JEU
+# NOM DU JEU : la synergie des esprits
 type: jeu de cartes
 
 ## 3C
