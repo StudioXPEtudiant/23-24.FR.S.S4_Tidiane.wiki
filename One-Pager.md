@@ -5,7 +5,7 @@ type: jeu de cartes
 
 ### Camera
 
-Première personne vue de dessus, pas contrôlable
+2D vue de coté/face (inscription)
 
 ### Character
 
