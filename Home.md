@@ -4,4 +4,4 @@ si vous voulez des information général allez sur le [[One Pager]] ,
 
 pour les [[information sur les cartes]] ,
 
-pour des 
+pour des [[astuces sur la présentation des pages]]
