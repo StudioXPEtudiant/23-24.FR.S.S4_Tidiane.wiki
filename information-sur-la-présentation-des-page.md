@@ -1,1 +1,1 @@
-test
+[[]] = lien vers autre page
