@@ -1,5 +1,7 @@
 Bienvenue sur le Wiki de La Synergie Des Esprits
 
-si vous voulez des information général allez sur le [[One Pager]]
+si vous voulez des information général allez sur le [[One Pager]] ,
 
-[[information sur les cartes]]
+pour les [[information sur les cartes]] ,
+
+pour des 
