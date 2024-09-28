@@ -2,6 +2,7 @@
 Les types de cartes sont divisé en 3 grande catégorie en premier il y a _les esprits élémentaires_ (qui pour plus de simplicité sera appelé élément)qui compte les esprits de feus, de plantes, d'eau et de foudres. En deuxième il y a les _démons violets_ (aussi appelé violet ). En troisième les _mages blanc_ (aussi appelé blanc).
 
 # équilibrage
+![rapportdeforce1](https://github.com/user-attachments/assets/7b52e683-46b8-4cbd-9eb4-7ccd2a4070fa)
 
 ## force/faiblesse
 
