@@ -53,10 +53,10 @@ N3 14/6 6/14
 
 N4 15/7 7/15
 
-### synergies :
+### synergies 
 
 il existe 3 type de synergies : les synergies élémentaires, les synergies blanche et les synergies violettes
 
-#### synergies élémentaire : 
+#### synergies élémentaire 
 
 
