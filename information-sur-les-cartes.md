@@ -19,6 +19,7 @@ Exemple : plante 9/7 vs eau 9/7
 plante fera 10 de dégâts et eau en fera 8
 
 Les synergies élémentaires ne sont pas égale il y a FEU/eau --> PLANTE/foudre --> EAU/feu --> FOUDRE/plante …
+ >wiki synergies
 
 (il y a un chef dans la synergie mais il n'a pas de bonus)
 
