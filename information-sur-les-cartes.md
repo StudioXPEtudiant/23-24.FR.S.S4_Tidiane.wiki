@@ -90,44 +90,4 @@ N4 15/7 7/15
 
 ### synergies :
 
--feu/eau :
-
-N1 +3
-
-N2 +3
-
-N3 +3
-
-N4 +3
-
--plante/foudre :
-
-N1 +3
-
-N2 +3
-
-N3 +3
-
-N4 +3
-
--blanc :
-
-N1 +3
-
-N2 +3
-
-N3 +3
-
-N4 +3
-
-
--violet :
-
-N1 +3
-
-N2 +3
-
-N3 +3
-
-N4 +3
-
+il existe 3 type de synergies : les synergies élémantaires, les synergies blanche et les synergies violettes
