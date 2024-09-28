@@ -60,4 +60,6 @@ il existe 3 type de synergies : les synergies élémentaires, les synergies blan
 
 #### synergies élémentaire 
 
+c'est l'association de deux éléments opposés
+
 
