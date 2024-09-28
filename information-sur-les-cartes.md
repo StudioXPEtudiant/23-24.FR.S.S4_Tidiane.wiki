@@ -68,4 +68,9 @@ cette association fait augmenter leur state de 3
 
 ![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
 
+#### synergies violette
+
+on enlever un point a chaque carte elementaire par nombre de carte violette sauf pour la premiere
+
+![rapportdeforce3](https://github.com/user-attachments/assets/c892acdf-2910-4325-b6ed-519f6c6982ee)
 
