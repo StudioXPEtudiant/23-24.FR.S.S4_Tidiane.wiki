@@ -62,4 +62,6 @@ il existe 3 type de synergies : les synergies élémentaires, les synergies blan
 
 c'est l'association de deux éléments opposés
 
+![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
+
 
