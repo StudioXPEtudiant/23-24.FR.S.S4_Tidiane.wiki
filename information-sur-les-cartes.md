@@ -55,4 +55,8 @@ N4 15/7 7/15
 
 ### synergies :
 
-il existe 3 type de synergies : les synergies élémantaires, les synergies blanche et les synergies violettes
+il existe 3 type de synergies : les synergies élémentaires, les synergies blanche et les synergies violettes
+
+#### synergies élémentaire : 
+
+
