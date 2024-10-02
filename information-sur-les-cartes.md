@@ -80,3 +80,6 @@ on enlève un point au carte violette part nombre de carte violette et part nomb
 
 ET on désactive la synergies violette pour chaque carte blanche et pour chaque carte violette ( le fonctionnement est le même que pour l'autre effet de la synergies )
 
+![rapportdeforce3](https://github.com/user-attachments/assets/18ad7284-18cb-4387-a16c-622f3dd05ea6)
+
+
