@@ -64,13 +64,19 @@ il existe 3 type de synergies : les synergies élémentaires, les synergies blan
 
 c'est l'association de deux éléments opposés
 
-cette association fait augmenter leur state de 3
+cette association fait augmenter leur state de 3 points
 
 ![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
 
 #### synergies violette
 
-on enlever un point a chaque carte elementaire par nombre de carte violette sauf pour la premiere
+on enlève un point a chaque carte élémentaire par nombre de carte violette sauf pour la première
 
 ![rapportdeforce3](https://github.com/user-attachments/assets/c892acdf-2910-4325-b6ed-519f6c6982ee)
+
+#### synergies blanche
+
+on enlève un point au carte violette part nombre de carte violette et part nombre de carte blanche (EXEMPLE : une cB (carte blache) vs 2 cV = -1p pour chaque carte violette, 3 cB vs 2 cV = -2p)
+
+ET on désactive la synergies violette pour chaque carte blanche et pour chaque carte violette ( le fonctionnement est le même que pour l'autre effet de la synergies )
 
