@@ -11,16 +11,13 @@ type: jeu de cartes
 
 > en combat:
 
--poser une carte
+-poser et reprendre une carte
 
--choisir les 2 cartes qui vont attaquer (une carte attaquera celle en face d'elle, si il n'y a pas de carte en face elle attaquera celle la plus au centre, sinon elle attaque les PV du joueur adverses)
+-chaque carte attaque ce qui est devant elle de manier automatique
 
 -rappel des affinités
 
--tisser des liens d'affinité(pas automatique, comme les cartes attaquent en faces d'elles)
-- fin du tour on peut 2changé nos carte de place pour brouiller notre adversaire
-
-_-compétences?_
+-tisser des liens d'affinité (pas automatique, comme les cartes attaquent en faces d'elles)
 
    > Hors combat:
 
@@ -35,8 +32,6 @@ _-compétences?_
 -regarder sa collection de cartes
 
 -augmenter le niveau des cartes (via campagne)
-
-_-pouvoir spécial?_
 
 -Modifier son deck
 
