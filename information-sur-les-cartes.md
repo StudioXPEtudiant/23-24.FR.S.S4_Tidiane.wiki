@@ -5,7 +5,9 @@ Les types de cartes sont divisé en 3 grande catégorie en premier il y a _les e
 
 ## force/faiblesse
 
-feu --> plante --> eau --> foudre (ou électricité dans certains cas (parce que foudre et feu commence par un F donc maintenent foudre peut etre représenter ar un E et feu par un F) ) --> feu …
+feu ( F )* --> plante ( P ) --> eau ( E ) --> foudre ( L ) --> feu …
+
+*si besoin de représentation par une lettre majuscule
 
 ![rapportdeforce1](https://github.com/user-attachments/assets/ab1dcbf3-0348-4427-b617-c8e0b3bff903)
 
