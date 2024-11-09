@@ -70,7 +70,7 @@ cette association fait augmenter leur state de 3 points
 
 ![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
 
-`la suite est n'est qu'au stade d'idée`
+`la suite est n'est qu'au stade d'idée et ne sera probablement pas conserver`
 
 #### synergies violette
 
