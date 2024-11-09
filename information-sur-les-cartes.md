@@ -70,20 +70,8 @@ cette association fait augmenter leur state de 3 points
 
 ![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
 
-`la suite est n'est qu'au stade d'idée et ne sera probablement pas conserver`
 
 #### synergies violette
 
-on enlève un point a chaque carte élémentaire par nombre de carte violette sauf pour la première
-
-![rapportdeforce3](https://github.com/user-attachments/assets/c892acdf-2910-4325-b6ed-519f6c6982ee)
-
 #### synergies blanche
-
-on enlève un point au carte violette part nombre de carte violette et part nombre de carte blanche (EXEMPLE : une cB (carte blache) vs 2 cV = -1p pour chaque carte violette, 3 cB vs 2 cV = -2p)
-
-ET on désactive la synergies violette pour chaque carte blanche et pour chaque carte violette ( le fonctionnement est le même que pour l'autre effet de la synergies )
-
-![rapportdeforce3](https://github.com/user-attachments/assets/18ad7284-18cb-4387-a16c-622f3dd05ea6)
-
 
