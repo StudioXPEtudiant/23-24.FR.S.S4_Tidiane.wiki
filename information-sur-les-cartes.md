@@ -66,12 +66,19 @@ il existe 3 type de synergies : les synergies élémentaires, les synergies blan
 
 c'est l'association de deux éléments opposés
 
-cette association fait augmenter leur state de 3 points
+cette association fait augmenter leur attaque da 2 points
 
 ![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
 
 
 #### synergies violette
 
+-1 p d'attaque par carte violette sur le terrain
+
++2 contre des carte elementaire et -2 contre carte blanche
+
 #### synergies blanche
 
++ 1p d'attaque par carte blanche sur le terrain 
+
++2 contre des carte blanche et -2 contre carte elementaire
