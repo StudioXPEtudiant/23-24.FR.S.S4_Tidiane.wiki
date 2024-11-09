@@ -75,10 +75,6 @@ cette association fait augmenter leur attaque da 2 points
 
 -1 p d'attaque par carte violette sur le terrain
 
-+2 contre des carte elementaire et -2 contre carte blanche
-
 #### synergies blanche
 
 + 1p d'attaque par carte blanche sur le terrain 
-
-+2 contre des carte blanche et -2 contre carte elementaire
