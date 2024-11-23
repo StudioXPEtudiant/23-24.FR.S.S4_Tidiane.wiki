@@ -66,7 +66,7 @@ il existe 3 type de synergies : les synergies élémentaires, les synergies blan
 
 c'est l'association de deux éléments opposés
 
-cette association fait augmenter leur attaque da 2 points
+cette association fait augmenter leur attaque de 2 points
 
 ![rapportsdeforce2](https://github.com/user-attachments/assets/4741a94f-bd42-4cd7-90e3-5f48f21a05a8)
 
