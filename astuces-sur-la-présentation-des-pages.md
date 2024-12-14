@@ -1,4 +1,4 @@
-## NP : 
+## NP
 
 NP signifie non-prioritaire 
 
