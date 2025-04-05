@@ -15,9 +15,9 @@ violet --> élément --> blanc --> violet …
 
 ![rapportdeforce3](https://github.com/user-attachments/assets/e89dee89-3d88-49ec-99a7-123fcf8465db)
 
-fort = +2
+fort = +1
 
-faible = -2
+faible = -1
 
 Exemple : plante 9/7 vs eau 9/7
 
